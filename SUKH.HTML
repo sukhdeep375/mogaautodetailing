@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moga Auto Detailing</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+}
+
+header{
+background:#111;
+color:#fff;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.container{
+width:90%;
+margin:auto;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#f9c74f;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1400') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:20px;
+margin:15px 0;
+}
+
+.btn{
+background:#f9c74f;
+padding:12px 25px;
+text-decoration:none;
+color:black;
+border-radius:5px;
+font-weight:bold;
+}
+
+section{
+padding:60px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+font-size:35px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#f4f4f4;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.contact-form{
+max-width:600px;
+margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.contact-form button{
+background:#111;
+color:white;
+padding:12px 25px;
+border:none;
+cursor:pointer;
+}
+
+.map{
+margin-top:30px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">🚗 Moga Auto Detailing</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero" id="home">
+<div>
+<h1>Premium Car Detailing Services</h1>
+<p>Make Your Car Shine Like New</p>
+<a href="#contact" class="btn">Book Now</a>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+<div class="card">
+<h3>Car Wash</h3>
+<p>Professional interior & exterior cleaning.</p>
+</div>
+
+<div class="card">
+<h3>Ceramic Coating</h3>
+<p>Long-lasting paint protection.</p>
+</div>
+
+<div class="card">
+<h3>Paint Correction</h3>
+<p>Remove scratches and restore shine.</p>
+</div>
+
+<div class="card">
+<h3>Interior Detailing</h3>
+<p>Deep cleaning and sanitization.</p>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600">
+<img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600">
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<form class="contact-form">
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+<div class="map">
+<iframe
+src="ht…
